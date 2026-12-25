@@ -2,5 +2,6 @@
   "debian": 703,
   "fedora": 159,
   "arch": 298,
-  "windows": 2360
+  "windows": 2360,
+  "flatpak": 1
 }
